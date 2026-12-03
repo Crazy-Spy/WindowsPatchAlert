@@ -7,34 +7,91 @@
     "2026-08"
   ],
   "status_counts": {
-    "SAFE": 6,
-    "MONITOR": 8,
+    "SAFE": 5,
+    "MONITOR": 7,
     "CAUTION": 4,
-    "AFFECTED": 1,
+    "AFFECTED": 3,
     "UNKNOWN": 1
   },
   "metrics": {
     "total_kbs": 20,
     "oob_updates_count": 1,
     "active_kir_count": 3,
-    "active_known_issues_count": 5,
+    "active_known_issues_count": 7,
     "total_cves_count": 5,
     "exploited_cves_count": 2,
-    "unacknowledged_alerts_count": 5,
+    "unacknowledged_alerts_count": 7,
     "sources_total": 8,
     "sources_ok": 8,
     "sources_error": 0,
-    "last_checked_at": "2026-12-02T13:25:34Z",
+    "last_checked_at": "2026-12-03T17:42:03Z",
     "demo_records_count": 8,
     "live_records_count": 12,
     "using_demo_seed": false,
-    "last_refresh_at": "2026-12-02T13:25:34Z"
+    "last_refresh_at": "2026-12-03T17:42:03Z"
   },
   "advisory_banner": {
     "level": "AFFECTED",
-    "headline": "CRITICAL DEPLOYMENT ADVISORY (All Cycles): 1 Windows Update(s) (KB5044284) have confirmed severe regressions or Out-of-Band (OOB) replacements.",
-    "detail": "Pause broad deployment of KB5044284. Click any KB, OOB replacement, or Known Issue Rollback (KIR) link below to inspect the deployment rationale and mitigation policy.",
+    "headline": "CRITICAL DEPLOYMENT ADVISORY (All Cycles): 3 Windows Update(s) (KB5132061, KB5127936, KB5044284) have confirmed severe regressions or Out-of-Band (OOB) replacements.",
+    "detail": "Pause broad deployment of KB5132061, KB5127936, KB5044284. Click any KB, OOB replacement, or Known Issue Rollback (KIR) link below to inspect the deployment rationale and mitigation policy.",
     "items": [
+      {
+        "kb_number": "KB5132061",
+        "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+        "os_build": "26100.9974",
+        "health_status": "AFFECTED",
+        "rationale": "AFFECTED: Do not deploy KB5132061 without remediation. Confirmed critical component failure: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\" (Confirmed).",
+        "is_oob": false,
+        "oob_replaced_by_kbs": [],
+        "oob_replaces_kbs": [],
+        "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+        "kirs": [
+          {
+            "issue_title": "USB audio devices might fail to start or produce no sound Some USB Audio Class 1.0 devices display Code 10 after installing Windows 11, version 26H2",
+            "kir_gpo_name": null,
+            "kir_deployment_method": "Group Policy MSI (Enterprise Managed Devices)",
+            "kir_restart_required": true,
+            "kir_guidance_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2#4984msgdesc"
+          }
+        ],
+        "issues": [
+          {
+            "title": "USB audio devices might fail to start or produce no sound Some USB Audio Class 1.0 devices display Code 10 after installing Windows 11, version 26H2",
+            "status": "Resolved",
+            "severity": "Critical",
+            "oob_fix_kb": null,
+            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2#4984msgdesc"
+          },
+          {
+            "title": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.",
+            "status": "Confirmed",
+            "severity": "Critical",
+            "oob_fix_kb": null,
+            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#5112msgdesc"
+          }
+        ]
+      },
+      {
+        "kb_number": "KB5127936",
+        "windows_version": "Windows 11 26H2 / Windows 11 25H2",
+        "os_build": "26300.9818 / 26200.9818",
+        "health_status": "AFFECTED",
+        "rationale": "AFFECTED: Do not deploy KB5127936 without remediation. Confirmed critical component failure: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\" (Confirmed).",
+        "is_oob": false,
+        "oob_replaced_by_kbs": [],
+        "oob_replaces_kbs": [],
+        "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2",
+        "kirs": [],
+        "issues": [
+          {
+            "title": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.",
+            "status": "Confirmed",
+            "severity": "Critical",
+            "oob_fix_kb": null,
+            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5112msgdesc"
+          }
+        ]
+      },
       {
         "kb_number": "KB5044284",
         "windows_version": "Windows 11 24H2",
@@ -157,42 +214,42 @@
   "version_health": [
     {
       "total_kbs": 6,
-      "safe_count": 1,
-      "monitor_count": 4,
+      "safe_count": 0,
+      "monitor_count": 3,
       "caution_count": 1,
-      "affected_count": 0,
+      "affected_count": 2,
       "unknown_count": 0,
       "oob_count": 0,
       "kir_count": 3,
       "latest_release_date": "2026-11-10",
       "windows_version": "Windows 11 26H2",
-      "overall_status": "CAUTION",
+      "overall_status": "AFFECTED",
       "latest_kb": "KB5132061",
-      "latest_build": "26200 (Cumulative) / 26100 (Cumulative)",
-      "active_issues": 1
+      "latest_build": "26100.9974",
+      "active_issues": 3
     },
     {
       "total_kbs": 6,
-      "safe_count": 1,
-      "monitor_count": 4,
+      "safe_count": 0,
+      "monitor_count": 3,
       "caution_count": 1,
-      "affected_count": 0,
+      "affected_count": 2,
       "unknown_count": 0,
       "oob_count": 0,
       "kir_count": 3,
       "latest_release_date": "2026-11-10",
       "windows_version": "Windows 11 25H2",
-      "overall_status": "CAUTION",
+      "overall_status": "AFFECTED",
       "latest_kb": "KB5132061",
-      "latest_build": "26200 (Cumulative) / 26100 (Cumulative)",
-      "active_issues": 1
+      "latest_build": "26100.9974",
+      "active_issues": 3
     },
     {
       "total_kbs": 7,
       "safe_count": 0,
-      "monitor_count": 4,
+      "monitor_count": 3,
       "caution_count": 2,
-      "affected_count": 1,
+      "affected_count": 2,
       "unknown_count": 0,
       "oob_count": 1,
       "kir_count": 4,
@@ -200,8 +257,8 @@
       "windows_version": "Windows 11 24H2",
       "overall_status": "AFFECTED",
       "latest_kb": "KB5132061",
-      "latest_build": "26200 (Cumulative) / 26100 (Cumulative)",
-      "active_issues": 2
+      "latest_build": "26100.9974",
+      "active_issues": 3
     },
     {
       "total_kbs": 5,
@@ -253,6 +310,34 @@
     }
   ],
   "latest_alerts": [
+    {
+      "id": 7,
+      "kb_number": "KB5132061",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+      "severity": "AFFECTED",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5132061 Operational Health Changed: MONITOR -> AFFECTED",
+      "summary": "AFFECTED: Do not deploy KB5132061 without remediation. Confirmed critical component failure: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\" (Confirmed).",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-03T17:42:02Z"
+    },
+    {
+      "id": 6,
+      "kb_number": "KB5127936",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2",
+      "severity": "AFFECTED",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5127936 Operational Health Changed: SAFE -> AFFECTED",
+      "summary": "AFFECTED: Do not deploy KB5127936 without remediation. Confirmed critical component failure: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\" (Confirmed).",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-03T17:42:02Z"
+    },
     {
       "id": 5,
       "kb_number": "KB5127648",
@@ -327,16 +412,16 @@
   "collector": {
     "is_running": false,
     "current_source": null,
-    "started_at": "2026-12-02T13:25:33Z",
-    "finished_at": "2026-12-02T13:25:34Z",
+    "started_at": "2026-12-03T17:42:02Z",
+    "finished_at": "2026-12-03T17:42:03Z",
     "last_trigger": "scheduled_action",
     "last_status": "COMPLETED",
     "sources_total": 8,
     "sources_completed": 8,
     "sources_succeeded": 8,
     "sources_failed": 0,
-    "changes_detected": 16,
-    "last_summary": "Checked 8/8 Microsoft sources: 8 succeeded, 0 failed, 16 field-level change(s) recorded.",
+    "changes_detected": 31,
+    "last_summary": "Checked 8/8 Microsoft sources: 8 succeeded, 0 failed, 31 field-level change(s) recorded.",
     "errors": [],
     "schedule_interval_minutes": 240
   }
