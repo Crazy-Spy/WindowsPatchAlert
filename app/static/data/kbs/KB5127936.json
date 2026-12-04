@@ -25,7 +25,7 @@
   "telemetry_verified": true,
   "data_origin": "Microsoft Release Health (Live Sync)",
   "is_demo": false,
-  "last_checked_at": "2026-12-04T10:03:53Z",
+  "last_checked_at": "2026-12-04T20:09:16Z",
   "content_hash": "1dc35e9643c865637bd4359df7b5d2c03a6eb6a8b8c8b6bab410e6e44b83af0c",
   "summary": null,
   "highlights": null,
@@ -37,7 +37,7 @@
       "windows_version": "Windows 11 26H2 / Windows 11 25H2",
       "os_build": "26300.9818 / 26200.9818",
       "title": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.",
-      "symptoms": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen. | OS Build 26200.9818 KB5127936 2026-10-28 | Confirmed | 2026-12-02 19:18 PT Windows might not start on devices with old versions of the PxHlpa64.sys driver Status Originating update History Confirmed OS Build 26200.9818 KB5127936 2026-10-28 Last updated: 2026-12-02, 19:18 PT Opened: 2026-12-02, 19:09 PT After installing Windows updates released on or after October 28, 2026 ( KB5127936 ) and restarting the device, some Windows devices with Adobe Photoshop Elements 9 or older versions of Roxio or Corel disc-burning software might not start. Affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen. This issue occurs on devices with version 3.1.16 or earlier of the PxHlpa64.sys driver. This driver is installed by Adobe Photoshop Elements 9 and older versions of Roxio, Corel, or Sonic disc-burning software. When virtualization-based security (VBS) is enabled, Windows cannot load the affected driver during startup. Driver version 3.1.17 and later versio",
+      "symptoms": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen. | OS Build 26200.9818 KB5127936 2026-10-28 | Confirmed | 2026-12-02 19:35 PT Windows might not start on devices with old versions of the PxHlpa64.sys driver Status Originating update History Confirmed OS Build 26200.9818 KB5127936 2026-10-28 Last updated: 2026-12-02, 19:35 PT Opened: 2026-12-02, 19:09 PT After installing Windows updates released on or after October 28, 2026 ( KB5127936 ) and restarting the device, some Windows devices with Adobe Photoshop Elements 9 or older versions of Roxio or Corel disc-burning software might not start. Affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen. This issue occurs on devices with version 3.1.16 or earlier of the PxHlpa64.sys driver. This driver is installed by Adobe Photoshop Elements 9 and older versions of Roxio, Corel, or Sonic disc-burning software. When virtualization-based security (VBS) is enabled, Windows cannot load the affected driver during startup. Driver version 3.1.17 and later versio",
       "status": "Confirmed",
       "severity": "Critical",
       "is_severe_failure": true,
@@ -54,7 +54,7 @@
       "resolved_date": null,
       "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5112msgdesc",
       "is_demo": 0,
-      "content_hash": "6cebfdcf74aa16c65342f8369b19766e28d61ceab471ee8e72418394fe6de29d"
+      "content_hash": "e899b26d91956cc3c6dae4776c76b98f0de0ed6baf08387ce3d08d0389c8da47"
     }
   ],
   "cves": [],
@@ -108,6 +108,34 @@
     }
   ],
   "changes": [
+    {
+      "id": 1397,
+      "entity_type": "KNOWN_ISSUE",
+      "entity_id": "LIVE-0B0C2C919CBE",
+      "kb_number": "KB5127936",
+      "field_name": "symptoms",
+      "old_value": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen. | OS Build 26300.9818 KB5127936 2026-10-28 | Confirmed | 2026-12-02 19:35 PT Windows might not start on devices with old versions of the PxHlpa64.sys driver Status Originating update History Confirmed OS Build 26300.9818 KB5127936 2026-10-28 Last updated: 2026-12-02, 19:35 PT Opened: 2026-12-02, 19:09 PT After installing Windows updates released on or after October 28, 2026 ( KB5127936 ) and restarting the device, some Windows devices with Adobe Photoshop Elements 9 or older versions of Roxio or Corel disc-burning software might not start. Affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen. This issue occurs on devices with version 3.1.16 or earlier of the PxHlpa64.sys driver. This driver is installed by Adobe Photoshop Elements 9 and older versions of Roxio, Corel, or Sonic disc-burning software. When virtualization-based security (VBS) is enabled, Windows cannot load the affected driver during startup. Driver version 3.1.17 and later versio",
+      "new_value": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen. | OS Build 26200.9818 KB5127936 2026-10-28 | Confirmed | 2026-12-02 19:35 PT Windows might not start on devices with old versions of the PxHlpa64.sys driver Status Originating update History Confirmed OS Build 26200.9818 KB5127936 2026-10-28 Last updated: 2026-12-02, 19:35 PT Opened: 2026-12-02, 19:09 PT After installing Windows updates released on or after October 28, 2026 ( KB5127936 ) and restarting the device, some Windows devices with Adobe Photoshop Elements 9 or older versions of Roxio or Corel disc-burning software might not start. Affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen. This issue occurs on devices with version 3.1.16 or earlier of the PxHlpa64.sys driver. This driver is installed by Adobe Photoshop Elements 9 and older versions of Roxio, Corel, or Sonic disc-burning software. When virtualization-based security (VBS) is enabled, Windows cannot load the affected driver during startup. Driver version 3.1.17 and later versio",
+      "change_type": "UPDATED",
+      "content_hash": "e899b26d91956cc3c6dae4776c76b98f0de0ed6baf08387ce3d08d0389c8da47",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5112msgdesc",
+      "is_demo": false,
+      "detected_at": "2026-12-04T20:09:16Z"
+    },
+    {
+      "id": 1392,
+      "entity_type": "KNOWN_ISSUE",
+      "entity_id": "LIVE-0B0C2C919CBE",
+      "kb_number": "KB5127936",
+      "field_name": "symptoms",
+      "old_value": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen. | OS Build 26200.9818 KB5127936 2026-10-28 | Confirmed | 2026-12-02 19:18 PT Windows might not start on devices with old versions of the PxHlpa64.sys driver Status Originating update History Confirmed OS Build 26200.9818 KB5127936 2026-10-28 Last updated: 2026-12-02, 19:18 PT Opened: 2026-12-02, 19:09 PT After installing Windows updates released on or after October 28, 2026 ( KB5127936 ) and restarting the device, some Windows devices with Adobe Photoshop Elements 9 or older versions of Roxio or Corel disc-burning software might not start. Affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen. This issue occurs on devices with version 3.1.16 or earlier of the PxHlpa64.sys driver. This driver is installed by Adobe Photoshop Elements 9 and older versions of Roxio, Corel, or Sonic disc-burning software. When virtualization-based security (VBS) is enabled, Windows cannot load the affected driver during startup. Driver version 3.1.17 and later versio",
+      "new_value": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen. | OS Build 26300.9818 KB5127936 2026-10-28 | Confirmed | 2026-12-02 19:35 PT Windows might not start on devices with old versions of the PxHlpa64.sys driver Status Originating update History Confirmed OS Build 26300.9818 KB5127936 2026-10-28 Last updated: 2026-12-02, 19:35 PT Opened: 2026-12-02, 19:09 PT After installing Windows updates released on or after October 28, 2026 ( KB5127936 ) and restarting the device, some Windows devices with Adobe Photoshop Elements 9 or older versions of Roxio or Corel disc-burning software might not start. Affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen. This issue occurs on devices with version 3.1.16 or earlier of the PxHlpa64.sys driver. This driver is installed by Adobe Photoshop Elements 9 and older versions of Roxio, Corel, or Sonic disc-burning software. When virtualization-based security (VBS) is enabled, Windows cannot load the affected driver during startup. Driver version 3.1.17 and later versio",
+      "change_type": "UPDATED",
+      "content_hash": "8dd108fb5ee3975893998e4236d1648a493c65edc462245120f9ec107d22ed74",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2#5112msgdesc",
+      "is_demo": false,
+      "detected_at": "2026-12-04T20:09:16Z"
+    },
     {
       "id": 1379,
       "entity_type": "KNOWN_ISSUE",
