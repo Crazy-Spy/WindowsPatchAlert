@@ -1,0 +1,146 @@
+{
+  "kb_number": "KB5134650",
+  "title": "Cumulative Security Update KB5134650 for Windows 11 23H2 (OS Build 22631)",
+  "windows_version": "Windows 11 23H2",
+  "os_build": "22631 (Cumulative)",
+  "release_date": "2026-12-08",
+  "patch_tuesday_cycle": "2026-12",
+  "update_type": "Cumulative",
+  "is_security_update": true,
+  "is_oob": false,
+  "has_kir": false,
+  "health_status": "SAFE",
+  "health_rationale": "SAFE: Official Microsoft Release Health telemetry verified for KB5134650. No active known issues, Known Issue Rollbacks (KIR), or Out-of-Band (OOB) replacements are reported by Microsoft.",
+  "known_issues_count": 0,
+  "active_issues_count": 0,
+  "cve_count": 0,
+  "exploited_cve_count": 0,
+  "supersedes_kbs": [
+    "KB5126653"
+  ],
+  "superseded_by_kbs": [],
+  "oob_replaces_kbs": [],
+  "oob_replaced_by_kbs": [],
+  "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
+  "telemetry_verified": true,
+  "data_origin": "Microsoft Release Health (Live Sync)",
+  "is_demo": false,
+  "last_checked_at": "2026-12-08T22:53:00Z",
+  "content_hash": "00bf0ac9e9308853e4f20a5e608b9bd528719b8eb0ad976d7ff8e8c1f388ecf7",
+  "summary": null,
+  "highlights": null,
+  "known_issues": [],
+  "cves": [],
+  "relationships": [
+    {
+      "id": 1101,
+      "kb_number": "KB5134650",
+      "related_kb": "KB5126653",
+      "relationship_type": "supersedes",
+      "issue_key": "LIVE-5CF4B989E13B",
+      "description": "Resolves Known Issue from KB5126653 (2026-10-13): SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL can accumulate over t",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2#3721msgdesc"
+    }
+  ],
+  "lifecycle": [
+    {
+      "id": 2905,
+      "kb_number": "KB5134650",
+      "event_date": "2026-12-08",
+      "event_type": "RELEASED",
+      "title": "KB5134650 Released — Resolves KB5126653 Known Issue",
+      "details": "Update KB5134650 released on 2026-12-08 for Windows 11 23H2, resolving 'SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL c' from KB5126653.",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2#3721msgdesc"
+    }
+  ],
+  "changes": [
+    {
+      "id": 1579,
+      "entity_type": "KB",
+      "entity_id": "KB5134650",
+      "kb_number": "KB5134650",
+      "field_name": "health_rationale",
+      "old_value": "",
+      "new_value": "SAFE: Official Microsoft Release Health telemetry verified for KB5134650. No active known issues, Known Issue Rollbacks (KIR), or Out-of-Band (OOB) replacements are reported by Microsoft.",
+      "change_type": "UPDATED",
+      "content_hash": "00bf0ac9e9308853e4f20a5e608b9bd528719b8eb0ad976d7ff8e8c1f388ecf7",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
+      "is_demo": false,
+      "detected_at": "2026-12-08T22:53:00Z"
+    },
+    {
+      "id": 1578,
+      "entity_type": "KB",
+      "entity_id": "KB5134650",
+      "kb_number": "KB5134650",
+      "field_name": "health_status",
+      "old_value": "UNKNOWN",
+      "new_value": "SAFE",
+      "change_type": "STATUS_CHANGED",
+      "content_hash": "00bf0ac9e9308853e4f20a5e608b9bd528719b8eb0ad976d7ff8e8c1f388ecf7",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
+      "is_demo": false,
+      "detected_at": "2026-12-08T22:53:00Z"
+    },
+    {
+      "id": 1571,
+      "entity_type": "KB",
+      "entity_id": "KB5134650",
+      "kb_number": "KB5134650",
+      "field_name": "health_status",
+      "old_value": "",
+      "new_value": "UNKNOWN",
+      "change_type": "CREATED",
+      "content_hash": "d7c393be53656832f17ab7de04c74154531297641852afb6b3e7ebf1a66845d6",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
+      "is_demo": false,
+      "detected_at": "2026-12-08T22:53:00Z"
+    },
+    {
+      "id": 1570,
+      "entity_type": "KB",
+      "entity_id": "KB5134650",
+      "kb_number": "KB5134650",
+      "field_name": "has_kir",
+      "old_value": "",
+      "new_value": "0",
+      "change_type": "CREATED",
+      "content_hash": "d7c393be53656832f17ab7de04c74154531297641852afb6b3e7ebf1a66845d6",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
+      "is_demo": false,
+      "detected_at": "2026-12-08T22:53:00Z"
+    },
+    {
+      "id": 1569,
+      "entity_type": "KB",
+      "entity_id": "KB5134650",
+      "kb_number": "KB5134650",
+      "field_name": "is_oob",
+      "old_value": "",
+      "new_value": "0",
+      "change_type": "CREATED",
+      "content_hash": "d7c393be53656832f17ab7de04c74154531297641852afb6b3e7ebf1a66845d6",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
+      "is_demo": false,
+      "detected_at": "2026-12-08T22:53:00Z"
+    },
+    {
+      "id": 1568,
+      "entity_type": "KB",
+      "entity_id": "KB5134650",
+      "kb_number": "KB5134650",
+      "field_name": "title",
+      "old_value": "",
+      "new_value": "Cumulative Security Update KB5134650 for Windows 11 23H2 (OS Build 22631)",
+      "change_type": "CREATED",
+      "content_hash": "d7c393be53656832f17ab7de04c74154531297641852afb6b3e7ebf1a66845d6",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
+      "is_demo": false,
+      "detected_at": "2026-12-08T22:53:00Z"
+    }
+  ],
+  "risk_factors": [
+    "Official Microsoft Release Health telemetry verified.",
+    "Zero active, mitigated, or investigating known issues reported by Microsoft."
+  ]
+}

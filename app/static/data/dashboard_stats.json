@@ -1,97 +1,41 @@
 {
   "selected_cycle": "all",
   "available_cycles": [
+    "2026-12",
     "2026-11",
     "2026-10",
     "2026-09",
     "2026-08"
   ],
   "status_counts": {
-    "SAFE": 5,
-    "MONITOR": 7,
-    "CAUTION": 4,
-    "AFFECTED": 3,
+    "SAFE": 7,
+    "MONITOR": 11,
+    "CAUTION": 2,
+    "AFFECTED": 1,
     "UNKNOWN": 1
   },
   "metrics": {
-    "total_kbs": 20,
+    "total_kbs": 22,
     "oob_updates_count": 1,
     "active_kir_count": 3,
-    "active_known_issues_count": 7,
+    "active_known_issues_count": 3,
     "total_cves_count": 5,
     "exploited_cves_count": 2,
-    "unacknowledged_alerts_count": 7,
+    "unacknowledged_alerts_count": 11,
     "sources_total": 8,
     "sources_ok": 8,
     "sources_error": 0,
-    "last_checked_at": "2026-12-08T09:12:31Z",
+    "last_checked_at": "2026-12-08T22:53:00Z",
     "demo_records_count": 8,
-    "live_records_count": 12,
+    "live_records_count": 14,
     "using_demo_seed": false,
-    "last_refresh_at": "2026-12-08T09:12:32Z"
+    "last_refresh_at": "2026-12-08T22:53:01Z"
   },
   "advisory_banner": {
     "level": "AFFECTED",
-    "headline": "CRITICAL DEPLOYMENT ADVISORY (All Cycles): 3 Windows Update(s) (KB5132061, KB5127936, KB5044284) have confirmed severe regressions or Out-of-Band (OOB) replacements.",
-    "detail": "Pause broad deployment of KB5132061, KB5127936, KB5044284. Click any KB, OOB replacement, or Known Issue Rollback (KIR) link below to inspect the deployment rationale and mitigation policy.",
+    "headline": "CRITICAL DEPLOYMENT ADVISORY (All Cycles): 1 Windows Update(s) (KB5044284) have confirmed severe regressions or Out-of-Band (OOB) replacements.",
+    "detail": "Pause broad deployment of KB5044284. Click any KB, OOB replacement, or Known Issue Rollback (KIR) link below to inspect the deployment rationale and mitigation policy.",
     "items": [
-      {
-        "kb_number": "KB5132061",
-        "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
-        "os_build": "26100.9974",
-        "health_status": "AFFECTED",
-        "rationale": "AFFECTED: Do not deploy KB5132061 without remediation. Confirmed critical component failure: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\" (Confirmed).",
-        "is_oob": false,
-        "oob_replaced_by_kbs": [],
-        "oob_replaces_kbs": [],
-        "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
-        "kirs": [
-          {
-            "issue_title": "USB audio devices might fail to start or produce no sound Some USB Audio Class 1.0 devices display Code 10 after installing Windows 11, version 26H2",
-            "kir_gpo_name": null,
-            "kir_deployment_method": "Group Policy MSI (Enterprise Managed Devices)",
-            "kir_restart_required": true,
-            "kir_guidance_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2#4984msgdesc"
-          }
-        ],
-        "issues": [
-          {
-            "title": "USB audio devices might fail to start or produce no sound Some USB Audio Class 1.0 devices display Code 10 after installing Windows 11, version 26H2",
-            "status": "Resolved",
-            "severity": "Critical",
-            "oob_fix_kb": null,
-            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2#4984msgdesc"
-          },
-          {
-            "title": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.",
-            "status": "Confirmed",
-            "severity": "Critical",
-            "oob_fix_kb": null,
-            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#5112msgdesc"
-          }
-        ]
-      },
-      {
-        "kb_number": "KB5127936",
-        "windows_version": "Windows 11 26H2 / Windows 11 25H2",
-        "os_build": "26300.9818 / 26200.9818",
-        "health_status": "AFFECTED",
-        "rationale": "AFFECTED: Do not deploy KB5127936 without remediation. Confirmed critical component failure: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\" (Confirmed).",
-        "is_oob": false,
-        "oob_replaced_by_kbs": [],
-        "oob_replaces_kbs": [],
-        "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2",
-        "kirs": [],
-        "issues": [
-          {
-            "title": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.",
-            "status": "Confirmed",
-            "severity": "Critical",
-            "oob_fix_kb": null,
-            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5112msgdesc"
-          }
-        ]
-      },
       {
         "kb_number": "KB5044284",
         "windows_version": "Windows 11 24H2",
@@ -166,115 +110,73 @@
             "source_url": "https://support.microsoft.com/help/5044285#known-issues-in-this-update"
           }
         ]
-      },
-      {
-        "kb_number": "KB5127648",
-        "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
-        "os_build": "26200.9711 / 26100.9711 / 26300.9711",
-        "health_status": "CAUTION",
-        "rationale": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL can accumulate over time\".",
-        "is_oob": false,
-        "oob_replaced_by_kbs": [],
-        "oob_replaces_kbs": [],
-        "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
-        "kirs": [],
-        "issues": [
-          {
-            "title": "SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL can accumulate over time",
-            "status": "Confirmed",
-            "severity": "High",
-            "oob_fix_kb": null,
-            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#3721msgdesc"
-          }
-        ]
-      },
-      {
-        "kb_number": "KB5126653",
-        "windows_version": "Windows 11 23H2",
-        "os_build": "22631.7652",
-        "health_status": "CAUTION",
-        "rationale": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL can accumulate over time\".",
-        "is_oob": false,
-        "oob_replaced_by_kbs": [],
-        "oob_replaces_kbs": [],
-        "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
-        "kirs": [],
-        "issues": [
-          {
-            "title": "SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL can accumulate over time",
-            "status": "Confirmed",
-            "severity": "High",
-            "oob_fix_kb": null,
-            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2#3721msgdesc"
-          }
-        ]
       }
     ]
   },
   "version_health": [
     {
-      "total_kbs": 6,
-      "safe_count": 0,
-      "monitor_count": 3,
-      "caution_count": 1,
-      "affected_count": 2,
+      "total_kbs": 7,
+      "safe_count": 1,
+      "monitor_count": 6,
+      "caution_count": 0,
+      "affected_count": 0,
       "unknown_count": 0,
       "oob_count": 0,
       "kir_count": 3,
-      "latest_release_date": "2026-11-10",
+      "latest_release_date": "2026-12-08",
       "windows_version": "Windows 11 26H2",
-      "overall_status": "AFFECTED",
-      "latest_kb": "KB5132061",
-      "latest_build": "26100.9974",
-      "active_issues": 3
-    },
-    {
-      "total_kbs": 6,
-      "safe_count": 0,
-      "monitor_count": 3,
-      "caution_count": 1,
-      "affected_count": 2,
-      "unknown_count": 0,
-      "oob_count": 0,
-      "kir_count": 3,
-      "latest_release_date": "2026-11-10",
-      "windows_version": "Windows 11 25H2",
-      "overall_status": "AFFECTED",
-      "latest_kb": "KB5132061",
-      "latest_build": "26100.9974",
-      "active_issues": 3
+      "overall_status": "MONITOR",
+      "latest_kb": "KB5135566",
+      "latest_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
+      "active_issues": 0
     },
     {
       "total_kbs": 7,
-      "safe_count": 0,
-      "monitor_count": 3,
-      "caution_count": 2,
-      "affected_count": 2,
+      "safe_count": 1,
+      "monitor_count": 6,
+      "caution_count": 0,
+      "affected_count": 0,
+      "unknown_count": 0,
+      "oob_count": 0,
+      "kir_count": 3,
+      "latest_release_date": "2026-12-08",
+      "windows_version": "Windows 11 25H2",
+      "overall_status": "MONITOR",
+      "latest_kb": "KB5135566",
+      "latest_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
+      "active_issues": 0
+    },
+    {
+      "total_kbs": 8,
+      "safe_count": 1,
+      "monitor_count": 5,
+      "caution_count": 1,
+      "affected_count": 1,
       "unknown_count": 0,
       "oob_count": 1,
       "kir_count": 4,
-      "latest_release_date": "2026-11-10",
+      "latest_release_date": "2026-12-08",
       "windows_version": "Windows 11 24H2",
       "overall_status": "AFFECTED",
-      "latest_kb": "KB5132061",
-      "latest_build": "26100.9974",
-      "active_issues": 3
+      "latest_kb": "KB5135566",
+      "latest_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
+      "active_issues": 1
     },
     {
-      "total_kbs": 5,
-      "safe_count": 2,
-      "monitor_count": 1,
-      "caution_count": 2,
+      "total_kbs": 6,
+      "safe_count": 3,
+      "monitor_count": 2,
+      "caution_count": 1,
       "affected_count": 0,
       "unknown_count": 0,
       "oob_count": 0,
       "kir_count": 2,
-      "latest_release_date": "2026-11-10",
+      "latest_release_date": "2026-12-08",
       "windows_version": "Windows 11 23H2",
       "overall_status": "CAUTION",
-      "latest_kb": "KB5131087",
+      "latest_kb": "KB5134650",
       "latest_build": "22631 (Cumulative)",
-      "active_issues": 2
+      "active_issues": 1
     },
     {
       "total_kbs": 2,
@@ -310,6 +212,62 @@
     }
   ],
   "latest_alerts": [
+    {
+      "id": 11,
+      "kb_number": "KB5126653",
+      "windows_version": "Windows 11 23H2",
+      "severity": "MONITOR",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5126653 Operational Health Changed: CAUTION -> MONITOR",
+      "summary": "MONITOR: Safe for phased rings with routine telemetry monitoring. Previously tracked known issue resolved: \"SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL can accumulate over time\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-08T22:53:00Z"
+    },
+    {
+      "id": 10,
+      "kb_number": "KB5132061",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+      "severity": "MONITOR",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5132061 Operational Health Changed: AFFECTED -> MONITOR",
+      "summary": "MONITOR: Safe for phased rings with routine telemetry monitoring. Previously tracked known issue resolved: \"USB audio devices might fail to start or produce no sound Some USB Audio Class 1.0 devices display Code 10 after installing Windows 11, version 26H2\"; Previously tracked known issue resolved: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-08T22:53:00Z"
+    },
+    {
+      "id": 9,
+      "kb_number": "KB5127648",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+      "severity": "MONITOR",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5127648 Operational Health Changed: CAUTION -> MONITOR",
+      "summary": "MONITOR: Safe for phased rings with routine telemetry monitoring. Previously tracked known issue resolved: \"SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL can accumulate over time\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-08T22:52:59Z"
+    },
+    {
+      "id": 8,
+      "kb_number": "KB5127936",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2",
+      "severity": "MONITOR",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5127936 Operational Health Changed: AFFECTED -> MONITOR",
+      "summary": "MONITOR: Safe for phased rings with routine telemetry monitoring. Previously tracked known issue resolved: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-08T22:52:59Z"
+    },
     {
       "id": 7,
       "kb_number": "KB5132061",
@@ -393,35 +351,21 @@
       "acknowledged_at": null,
       "is_demo": true,
       "created_at": "2026-10-15T12:00:00Z"
-    },
-    {
-      "id": 4,
-      "kb_number": "KB5044273",
-      "windows_version": "Windows 10 22H2",
-      "severity": "MONITOR",
-      "alert_type": "EXPLOITED_CVE",
-      "title": "[Reference Seed] Active Zero-Day Exploitation Reported in MSRC: CVE-2024-43573 & CVE-2024-43572",
-      "summary": "MSRC confirms active exploitation of CVE-2024-43573 (MSHTML Spoofing) and CVE-2024-43572 (MMC RCE). Addressed in October cumulative updates KB5044273, KB5044285, and OOB KB5045934.",
-      "source_url": "https://msrc.microsoft.com/update-guide/vulnerability/CVE-2024-43573",
-      "acknowledged": false,
-      "acknowledged_at": null,
-      "is_demo": true,
-      "created_at": "2026-10-13T20:00:00Z"
     }
   ],
   "collector": {
     "is_running": false,
     "current_source": null,
-    "started_at": "2026-12-08T09:12:30Z",
-    "finished_at": "2026-12-08T09:12:32Z",
+    "started_at": "2026-12-08T22:52:59Z",
+    "finished_at": "2026-12-08T22:53:01Z",
     "last_trigger": "scheduled_action",
     "last_status": "COMPLETED",
     "sources_total": 8,
     "sources_completed": 8,
     "sources_succeeded": 8,
     "sources_failed": 0,
-    "changes_detected": 13,
-    "last_summary": "Checked 8/8 Microsoft sources: 8 succeeded, 0 failed, 13 field-level change(s) recorded.",
+    "changes_detected": 39,
+    "last_summary": "Checked 8/8 Microsoft sources: 8 succeeded, 0 failed, 39 field-level change(s) recorded.",
     "errors": [],
     "schedule_interval_minutes": 240
   }

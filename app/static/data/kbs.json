@@ -1,6 +1,68 @@
 {
   "items": [
     {
+      "kb_number": "KB5135566",
+      "title": "Cumulative Security Update KB5135566 for Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2 (OS Build 26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative))",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+      "os_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
+      "release_date": "2026-12-08",
+      "patch_tuesday_cycle": "2026-12",
+      "update_type": "Cumulative",
+      "is_security_update": true,
+      "is_oob": false,
+      "has_kir": false,
+      "health_status": "SAFE",
+      "health_rationale": "SAFE: Official Microsoft Release Health telemetry verified for KB5135566. No active known issues, Known Issue Rollbacks (KIR), or Out-of-Band (OOB) replacements are reported by Microsoft.",
+      "known_issues_count": 0,
+      "active_issues_count": 0,
+      "cve_count": 0,
+      "exploited_cve_count": 0,
+      "supersedes_kbs": [
+        "KB5127648",
+        "KB5127936",
+        "KB5132061"
+      ],
+      "superseded_by_kbs": [],
+      "oob_replaces_kbs": [],
+      "oob_replaced_by_kbs": [],
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+      "telemetry_verified": true,
+      "data_origin": "Microsoft Release Health (Live Sync)",
+      "is_demo": false,
+      "last_checked_at": "2026-12-08T22:53:00Z",
+      "content_hash": "6930a4583b0c6da782033b541eeadf91076efb86cdc251ae2d0d7b6e8c29eeac"
+    },
+    {
+      "kb_number": "KB5134650",
+      "title": "Cumulative Security Update KB5134650 for Windows 11 23H2 (OS Build 22631)",
+      "windows_version": "Windows 11 23H2",
+      "os_build": "22631 (Cumulative)",
+      "release_date": "2026-12-08",
+      "patch_tuesday_cycle": "2026-12",
+      "update_type": "Cumulative",
+      "is_security_update": true,
+      "is_oob": false,
+      "has_kir": false,
+      "health_status": "SAFE",
+      "health_rationale": "SAFE: Official Microsoft Release Health telemetry verified for KB5134650. No active known issues, Known Issue Rollbacks (KIR), or Out-of-Band (OOB) replacements are reported by Microsoft.",
+      "known_issues_count": 0,
+      "active_issues_count": 0,
+      "cve_count": 0,
+      "exploited_cve_count": 0,
+      "supersedes_kbs": [
+        "KB5126653"
+      ],
+      "superseded_by_kbs": [],
+      "oob_replaces_kbs": [],
+      "oob_replaced_by_kbs": [],
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
+      "telemetry_verified": true,
+      "data_origin": "Microsoft Release Health (Live Sync)",
+      "is_demo": false,
+      "last_checked_at": "2026-12-08T22:53:00Z",
+      "content_hash": "00bf0ac9e9308853e4f20a5e608b9bd528719b8eb0ad976d7ff8e8c1f388ecf7"
+    },
+    {
       "kb_number": "KB5132061",
       "title": "Cumulative Update KB5132061 for Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2 (OS Build 26100.9974)",
       "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
@@ -11,25 +73,27 @@
       "is_security_update": true,
       "is_oob": false,
       "has_kir": true,
-      "health_status": "AFFECTED",
-      "health_rationale": "AFFECTED: Do not deploy KB5132061 without remediation. Confirmed critical component failure: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\" (Confirmed).",
+      "health_status": "MONITOR",
+      "health_rationale": "MONITOR: Safe for phased rings with routine telemetry monitoring. Previously tracked known issue resolved: \"USB audio devices might fail to start or produce no sound Some USB Audio Class 1.0 devices display Code 10 after installing Windows 11, version 26H2\"; Previously tracked known issue resolved: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\".",
       "known_issues_count": 2,
-      "active_issues_count": 1,
+      "active_issues_count": 0,
       "cve_count": 0,
       "exploited_cve_count": 0,
       "supersedes_kbs": [
         "KB5124008",
         "KB5124010"
       ],
-      "superseded_by_kbs": [],
+      "superseded_by_kbs": [
+        "KB5135566"
+      ],
       "oob_replaces_kbs": [],
       "oob_replaced_by_kbs": [],
       "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-08T09:12:31Z",
-      "content_hash": "d4554ed15dbd71e1e8e3dfbbc2f0bf13a3146e5fd5d61dd8812cf4283a5034fc"
+      "last_checked_at": "2026-12-08T22:53:00Z",
+      "content_hash": "86f5c84d3dd47dc524ce4923d0dff185f26e5c038966d5cdf3baaf7a3e827d4c"
     },
     {
       "kb_number": "KB5131096",
@@ -58,7 +122,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-08T09:12:31Z",
+      "last_checked_at": "2026-12-08T22:53:00Z",
       "content_hash": "9f6f224e0c25128fc108b18d6239e27b5a57cdf4d598d975fc73b0516b0dfc97"
     },
     {
@@ -88,7 +152,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-08T09:12:31Z",
+      "last_checked_at": "2026-12-08T22:53:00Z",
       "content_hash": "e1ec97c00cc4433fae142d0eb538a400367d2409dcf210486eda0afe257d3a0a"
     },
     {
@@ -102,24 +166,26 @@
       "is_security_update": true,
       "is_oob": false,
       "has_kir": false,
-      "health_status": "AFFECTED",
-      "health_rationale": "AFFECTED: Do not deploy KB5127936 without remediation. Confirmed critical component failure: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\" (Confirmed).",
+      "health_status": "MONITOR",
+      "health_rationale": "MONITOR: Safe for phased rings with routine telemetry monitoring. Previously tracked known issue resolved: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\".",
       "known_issues_count": 1,
-      "active_issues_count": 1,
+      "active_issues_count": 0,
       "cve_count": 0,
       "exploited_cve_count": 0,
       "supersedes_kbs": [
         "KB5124010"
       ],
-      "superseded_by_kbs": [],
+      "superseded_by_kbs": [
+        "KB5135566"
+      ],
       "oob_replaces_kbs": [],
       "oob_replaced_by_kbs": [],
       "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2",
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-08T09:12:31Z",
-      "content_hash": "1dc35e9643c865637bd4359df7b5d2c03a6eb6a8b8c8b6bab410e6e44b83af0c"
+      "last_checked_at": "2026-12-08T22:52:59Z",
+      "content_hash": "6cae0f75d6316dec6917be487c89ee2b728a09713de0592e3bf7af3df33a3a45"
     },
     {
       "kb_number": "KB5046109",
@@ -192,10 +258,10 @@
       "is_security_update": true,
       "is_oob": false,
       "has_kir": false,
-      "health_status": "CAUTION",
-      "health_rationale": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL can accumulate over time\".",
+      "health_status": "MONITOR",
+      "health_rationale": "MONITOR: Safe for phased rings with routine telemetry monitoring. Previously tracked known issue resolved: \"SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL can accumulate over time\".",
       "known_issues_count": 1,
-      "active_issues_count": 1,
+      "active_issues_count": 0,
       "cve_count": 0,
       "exploited_cve_count": 0,
       "supersedes_kbs": [
@@ -203,15 +269,17 @@
         "KB5124006",
         "KB5124010"
       ],
-      "superseded_by_kbs": [],
+      "superseded_by_kbs": [
+        "KB5135566"
+      ],
       "oob_replaces_kbs": [],
       "oob_replaced_by_kbs": [],
       "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-08T09:12:31Z",
-      "content_hash": "513e322cfaa455a182367b8a3de78ff608b29aba4143c678904d900df7fe0b82"
+      "last_checked_at": "2026-12-08T22:53:00Z",
+      "content_hash": "b85b5cda38a98df5866ca2974a5590080113750e964b22fef01c54e892d5e160"
     },
     {
       "kb_number": "KB5126653",
@@ -224,22 +292,24 @@
       "is_security_update": true,
       "is_oob": false,
       "has_kir": false,
-      "health_status": "CAUTION",
-      "health_rationale": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL can accumulate over time\".",
+      "health_status": "MONITOR",
+      "health_rationale": "MONITOR: Safe for phased rings with routine telemetry monitoring. Previously tracked known issue resolved: \"SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL can accumulate over time\".",
       "known_issues_count": 1,
-      "active_issues_count": 1,
+      "active_issues_count": 0,
       "cve_count": 0,
       "exploited_cve_count": 0,
       "supersedes_kbs": [],
-      "superseded_by_kbs": [],
+      "superseded_by_kbs": [
+        "KB5134650"
+      ],
       "oob_replaces_kbs": [],
       "oob_replaced_by_kbs": [],
       "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-08T09:12:31Z",
-      "content_hash": "e07024c1e8f607b357f3c3ad0dbe4e30b19a44b026d32ed09cc3cf308c448383"
+      "last_checked_at": "2026-12-08T22:53:00Z",
+      "content_hash": "a303f6e1b14dafd15562915d921efb94b2a46f4d83955194229917dc44005298"
     },
     {
       "kb_number": "KB5124006",
@@ -422,7 +492,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-08T09:12:31Z",
+      "last_checked_at": "2026-12-08T22:53:00Z",
       "content_hash": "06dc630153026cc9e183ae6a97304ec20dc135b5a193a1004727dcfdfa65598a"
     },
     {
@@ -453,7 +523,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-08T09:12:31Z",
+      "last_checked_at": "2026-12-08T22:53:00Z",
       "content_hash": "e93df655b205a00dbb590c978718bfa7dd60ae56fc20ad8e2ccf85dc624882ee"
     },
     {
@@ -483,7 +553,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-08T09:12:31Z",
+      "last_checked_at": "2026-12-08T22:53:00Z",
       "content_hash": "e0628da88ab8ebaf5b8215995cab59bff3cb1ecbfec34763fbc500ee969d7f2d"
     },
     {
@@ -513,7 +583,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-08T09:12:31Z",
+      "last_checked_at": "2026-12-08T22:53:00Z",
       "content_hash": "fa165a536a3b6614fdeda54ca0c379cd480f9fefa4661bb02871cf5ef4310ccb"
     },
     {
@@ -607,11 +677,12 @@
       "content_hash": "edf03361af6dd95a23ffd9a6b7a6173e3cafcd722556ba76c7d5d577136bd8f8"
     }
   ],
-  "total": 20,
+  "total": 22,
   "page": 1,
   "page_size": 200,
   "total_pages": 1,
   "available_cycles": [
+    "2026-12",
     "2026-11",
     "2026-10",
     "2026-09",

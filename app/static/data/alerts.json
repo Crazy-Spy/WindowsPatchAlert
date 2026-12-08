@@ -1,6 +1,62 @@
 {
   "items": [
     {
+      "id": 11,
+      "kb_number": "KB5126653",
+      "windows_version": "Windows 11 23H2",
+      "severity": "MONITOR",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5126653 Operational Health Changed: CAUTION -> MONITOR",
+      "summary": "MONITOR: Safe for phased rings with routine telemetry monitoring. Previously tracked known issue resolved: \"SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL can accumulate over time\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-08T22:53:00Z"
+    },
+    {
+      "id": 10,
+      "kb_number": "KB5132061",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+      "severity": "MONITOR",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5132061 Operational Health Changed: AFFECTED -> MONITOR",
+      "summary": "MONITOR: Safe for phased rings with routine telemetry monitoring. Previously tracked known issue resolved: \"USB audio devices might fail to start or produce no sound Some USB Audio Class 1.0 devices display Code 10 after installing Windows 11, version 26H2\"; Previously tracked known issue resolved: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-08T22:53:00Z"
+    },
+    {
+      "id": 9,
+      "kb_number": "KB5127648",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+      "severity": "MONITOR",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5127648 Operational Health Changed: CAUTION -> MONITOR",
+      "summary": "MONITOR: Safe for phased rings with routine telemetry monitoring. Previously tracked known issue resolved: \"SQL Server linked server connections might remain open Connections to external databases such as Oracle and PostgreSQL can accumulate over time\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-08T22:52:59Z"
+    },
+    {
+      "id": 8,
+      "kb_number": "KB5127936",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2",
+      "severity": "MONITOR",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5127936 Operational Health Changed: AFFECTED -> MONITOR",
+      "summary": "MONITOR: Safe for phased rings with routine telemetry monitoring. Previously tracked known issue resolved: \"Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen.\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-08T22:52:59Z"
+    },
+    {
       "id": 7,
       "kb_number": "KB5132061",
       "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
@@ -99,6 +155,6 @@
       "created_at": "2026-10-13T20:00:00Z"
     }
   ],
-  "total": 7,
-  "unacknowledged_count": 7
+  "total": 11,
+  "unacknowledged_count": 11
 }
