@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "id": 12,
+      "kb_number": "KB5135566",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+      "severity": "CAUTION",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5135566 Operational Health Changed: SAFE -> CAUTION",
+      "summary": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"Bluetooth hands-free calling might fail after installing Windows updates Bluetooth pairing succeeds, but hands-free audio endpoints might be missing or unavailable\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-10T19:06:11Z"
+    },
+    {
       "id": 11,
       "kb_number": "KB5126653",
       "windows_version": "Windows 11 23H2",
@@ -155,6 +169,6 @@
       "created_at": "2026-10-13T20:00:00Z"
     }
   ],
-  "total": 11,
-  "unacknowledged_count": 11
+  "total": 12,
+  "unacknowledged_count": 12
 }

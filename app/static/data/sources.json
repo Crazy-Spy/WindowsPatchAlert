@@ -9,13 +9,13 @@
       "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
       "enabled": true,
       "check_interval_minutes": 240,
-      "last_checked_at": "2026-12-10T02:00:52Z",
-      "last_success_at": "2026-12-10T02:00:52Z",
+      "last_checked_at": "2026-12-10T19:06:11Z",
+      "last_success_at": "2026-12-10T19:06:11Z",
       "last_status": "OK",
       "last_http_code": 200,
       "last_error": null,
-      "content_hash": "7b9ac11031a9a8e9cbf68371357d02d8c90d6e51468734ff6b77bfffb0a1b709",
-      "items_collected": 7
+      "content_hash": "cb45c98409eb94ffae6d868bc16c699f909b3d0b8cfa267d99a4bf2f017b46c4",
+      "items_collected": 8
     },
     {
       "id": 2,
@@ -26,13 +26,13 @@
       "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2",
       "enabled": true,
       "check_interval_minutes": 240,
-      "last_checked_at": "2026-12-10T02:00:52Z",
-      "last_success_at": "2026-12-10T02:00:52Z",
+      "last_checked_at": "2026-12-10T19:06:11Z",
+      "last_success_at": "2026-12-10T19:06:11Z",
       "last_status": "OK",
       "last_http_code": 200,
       "last_error": null,
-      "content_hash": "af11969cc30b9b7c7ac2012d6f1d066bc949add3f7b69639e03bd26d00c13b3c",
-      "items_collected": 8
+      "content_hash": "ea84bcf9c057dfefc1b1154c534f2c496c1f659f32d218469999c9433d686f4e",
+      "items_collected": 9
     },
     {
       "id": 3,
@@ -43,13 +43,13 @@
       "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
       "enabled": true,
       "check_interval_minutes": 240,
-      "last_checked_at": "2026-12-10T02:00:52Z",
-      "last_success_at": "2026-12-10T02:00:52Z",
+      "last_checked_at": "2026-12-10T19:06:11Z",
+      "last_success_at": "2026-12-10T19:06:11Z",
       "last_status": "OK",
       "last_http_code": 200,
       "last_error": null,
-      "content_hash": "7122e8b94c67238874d1e72e8f0ca6c9da6f9c9012f7da309019ec8b70c8ec58",
-      "items_collected": 9
+      "content_hash": "5e409b240ab5635a595fd76ec506551e822b103dbb351c284b0320494f4d7fd1",
+      "items_collected": 10
     },
     {
       "id": 4,
@@ -60,12 +60,12 @@
       "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
       "enabled": true,
       "check_interval_minutes": 240,
-      "last_checked_at": "2026-12-10T02:00:52Z",
-      "last_success_at": "2026-12-10T02:00:52Z",
+      "last_checked_at": "2026-12-10T19:06:11Z",
+      "last_success_at": "2026-12-10T19:06:11Z",
       "last_status": "OK",
       "last_http_code": 200,
       "last_error": null,
-      "content_hash": "630235cb2142c261d4f8feaebd77c52015aaadfaafe39f0375664c3182f364cc",
+      "content_hash": "75b73e71d8e50ea8c3f20a9d36e555a4bf9441101d4d4eb7a2e47afbdddc1d06",
       "items_collected": 6
     },
     {
@@ -77,12 +77,12 @@
       "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-22h2",
       "enabled": true,
       "check_interval_minutes": 240,
-      "last_checked_at": "2026-12-10T02:00:53Z",
-      "last_success_at": "2026-12-10T02:00:53Z",
+      "last_checked_at": "2026-12-10T19:06:12Z",
+      "last_success_at": "2026-12-10T19:06:12Z",
       "last_status": "OK",
       "last_http_code": 200,
       "last_error": null,
-      "content_hash": "3793c7ee3c61ac5ff107aed1ad6adb29b6a435aecb9448eafc0bcf41aa0c658d",
+      "content_hash": "589505974c8591bef604f6635d6785087fd176caadd3b1fea897987984e33464",
       "items_collected": 0
     },
     {
@@ -94,12 +94,12 @@
       "url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-10-22h2",
       "enabled": true,
       "check_interval_minutes": 240,
-      "last_checked_at": "2026-12-10T02:00:53Z",
-      "last_success_at": "2026-12-10T02:00:53Z",
+      "last_checked_at": "2026-12-10T19:06:12Z",
+      "last_success_at": "2026-12-10T19:06:12Z",
       "last_status": "OK",
       "last_http_code": 200,
       "last_error": null,
-      "content_hash": "d0804345bd9735c854d7e95e38500336935dad9e17dd6d0caa2ea2ebd0a883f0",
+      "content_hash": "2da20a9652709fe470c03e60f8097b2fc62aa629a3173c47e543e2166161533f",
       "items_collected": 3
     },
     {
@@ -111,12 +111,12 @@
       "url": "https://learn.microsoft.com/en-us/windows/release-health/windows-message-center",
       "enabled": true,
       "check_interval_minutes": 240,
-      "last_checked_at": "2026-12-10T02:00:53Z",
-      "last_success_at": "2026-12-10T02:00:53Z",
+      "last_checked_at": "2026-12-10T19:06:12Z",
+      "last_success_at": "2026-12-10T19:06:12Z",
       "last_status": "OK",
       "last_http_code": 200,
       "last_error": null,
-      "content_hash": "248ab33dd4cbfafd5fc7cdc9e2aa89af703d5514eb9c1ceccadb8428394f56ce",
+      "content_hash": "e265acb9ed5c7b7900cf16167565421a0468a4226be0dede0c4388637c578aa4",
       "items_collected": 0
     },
     {
@@ -128,12 +128,12 @@
       "url": "https://api.msrc.microsoft.com/cvrf/v3.0/updates",
       "enabled": true,
       "check_interval_minutes": 240,
-      "last_checked_at": "2026-12-10T02:00:53Z",
-      "last_success_at": "2026-12-10T02:00:53Z",
+      "last_checked_at": "2026-12-10T19:06:12Z",
+      "last_success_at": "2026-12-10T19:06:12Z",
       "last_status": "OK",
       "last_http_code": 200,
       "last_error": null,
-      "content_hash": "1a3fb7abde2695047621a91feb9357d98ff755524d6be217bb0ca34fb8b384df",
+      "content_hash": "61d53824582a4fc1466dd93d55964509721880b9a21c02030ad919918b28f572",
       "items_collected": 12
     }
   ],

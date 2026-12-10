@@ -8,9 +8,9 @@
     "2026-08"
   ],
   "status_counts": {
-    "SAFE": 7,
+    "SAFE": 6,
     "MONITOR": 11,
-    "CAUTION": 2,
+    "CAUTION": 3,
     "AFFECTED": 1,
     "UNKNOWN": 1
   },
@@ -18,18 +18,18 @@
     "total_kbs": 22,
     "oob_updates_count": 1,
     "active_kir_count": 3,
-    "active_known_issues_count": 3,
+    "active_known_issues_count": 4,
     "total_cves_count": 5,
     "exploited_cves_count": 2,
-    "unacknowledged_alerts_count": 11,
+    "unacknowledged_alerts_count": 12,
     "sources_total": 8,
     "sources_ok": 8,
     "sources_error": 0,
-    "last_checked_at": "2026-12-10T02:00:53Z",
+    "last_checked_at": "2026-12-10T19:06:12Z",
     "demo_records_count": 8,
     "live_records_count": 14,
     "using_demo_seed": false,
-    "last_refresh_at": "2026-12-10T02:00:53Z"
+    "last_refresh_at": "2026-12-10T19:06:13Z"
   },
   "advisory_banner": {
     "level": "AFFECTED",
@@ -64,6 +64,27 @@
             "severity": "Critical",
             "oob_fix_kb": "KB5045934",
             "source_url": "https://support.microsoft.com/help/5044284#known-issues-in-this-update"
+          }
+        ]
+      },
+      {
+        "kb_number": "KB5135566",
+        "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+        "os_build": "26300.10248 / 26200.10248 / 26100.10248",
+        "health_status": "CAUTION",
+        "rationale": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"Bluetooth hands-free calling might fail after installing Windows updates Bluetooth pairing succeeds, but hands-free audio endpoints might be missing or unavailable\".",
+        "is_oob": false,
+        "oob_replaced_by_kbs": [],
+        "oob_replaces_kbs": [],
+        "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+        "kirs": [],
+        "issues": [
+          {
+            "title": "Bluetooth hands-free calling might fail after installing Windows updates Bluetooth pairing succeeds, but hands-free audio endpoints might be missing or unavailable",
+            "status": "Confirmed",
+            "severity": "High",
+            "oob_fix_kb": null,
+            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#5123msgdesc"
           }
         ]
       },
@@ -116,41 +137,41 @@
   "version_health": [
     {
       "total_kbs": 7,
-      "safe_count": 1,
+      "safe_count": 0,
       "monitor_count": 6,
-      "caution_count": 0,
+      "caution_count": 1,
       "affected_count": 0,
       "unknown_count": 0,
       "oob_count": 0,
       "kir_count": 3,
       "latest_release_date": "2026-12-08",
       "windows_version": "Windows 11 26H2",
-      "overall_status": "MONITOR",
+      "overall_status": "CAUTION",
       "latest_kb": "KB5135566",
-      "latest_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
-      "active_issues": 0
+      "latest_build": "26300.10248 / 26200.10248 / 26100.10248",
+      "active_issues": 1
     },
     {
       "total_kbs": 7,
-      "safe_count": 1,
+      "safe_count": 0,
       "monitor_count": 6,
-      "caution_count": 0,
+      "caution_count": 1,
       "affected_count": 0,
       "unknown_count": 0,
       "oob_count": 0,
       "kir_count": 3,
       "latest_release_date": "2026-12-08",
       "windows_version": "Windows 11 25H2",
-      "overall_status": "MONITOR",
+      "overall_status": "CAUTION",
       "latest_kb": "KB5135566",
-      "latest_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
-      "active_issues": 0
+      "latest_build": "26300.10248 / 26200.10248 / 26100.10248",
+      "active_issues": 1
     },
     {
       "total_kbs": 8,
-      "safe_count": 1,
+      "safe_count": 0,
       "monitor_count": 5,
-      "caution_count": 1,
+      "caution_count": 2,
       "affected_count": 1,
       "unknown_count": 0,
       "oob_count": 1,
@@ -159,8 +180,8 @@
       "windows_version": "Windows 11 24H2",
       "overall_status": "AFFECTED",
       "latest_kb": "KB5135566",
-      "latest_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
-      "active_issues": 1
+      "latest_build": "26300.10248 / 26200.10248 / 26100.10248",
+      "active_issues": 2
     },
     {
       "total_kbs": 6,
@@ -212,6 +233,20 @@
     }
   ],
   "latest_alerts": [
+    {
+      "id": 12,
+      "kb_number": "KB5135566",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+      "severity": "CAUTION",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5135566 Operational Health Changed: SAFE -> CAUTION",
+      "summary": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"Bluetooth hands-free calling might fail after installing Windows updates Bluetooth pairing succeeds, but hands-free audio endpoints might be missing or unavailable\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-10T19:06:11Z"
+    },
     {
       "id": 11,
       "kb_number": "KB5126653",
@@ -337,35 +372,21 @@
       "acknowledged_at": null,
       "is_demo": true,
       "created_at": "2026-10-16T14:30:00Z"
-    },
-    {
-      "id": 3,
-      "kb_number": "KB5044285",
-      "windows_version": "Windows 11 23H2",
-      "severity": "CAUTION",
-      "alert_type": "KIR_ISSUED",
-      "title": "[Reference Seed] Known Issue Rollback (KIR) Group Policy Issued for KB5044285 (Windows 11 23H2)",
-      "summary": "Enterprise-managed endpoints require Group Policy MSI 'KB5044285 241014_21401 Known Issue Rollback' and a system restart to mitigate USB IPP printer protocol issues.",
-      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-23h2",
-      "acknowledged": false,
-      "acknowledged_at": null,
-      "is_demo": true,
-      "created_at": "2026-10-15T12:00:00Z"
     }
   ],
   "collector": {
     "is_running": false,
     "current_source": null,
-    "started_at": "2026-12-10T02:00:52Z",
-    "finished_at": "2026-12-10T02:00:53Z",
+    "started_at": "2026-12-10T19:06:11Z",
+    "finished_at": "2026-12-10T19:06:13Z",
     "last_trigger": "scheduled_action",
     "last_status": "COMPLETED",
     "sources_total": 8,
     "sources_completed": 8,
     "sources_succeeded": 8,
     "sources_failed": 0,
-    "changes_detected": 13,
-    "last_summary": "Checked 8/8 Microsoft sources: 8 succeeded, 0 failed, 13 field-level change(s) recorded.",
+    "changes_detected": 25,
+    "last_summary": "Checked 8/8 Microsoft sources: 8 succeeded, 0 failed, 25 field-level change(s) recorded.",
     "errors": [],
     "schedule_interval_minutes": 240
   }
