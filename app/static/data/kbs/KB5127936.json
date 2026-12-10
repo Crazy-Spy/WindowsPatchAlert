@@ -27,7 +27,7 @@
   "telemetry_verified": true,
   "data_origin": "Microsoft Release Health (Live Sync)",
   "is_demo": false,
-  "last_checked_at": "2026-12-09T08:49:06Z",
+  "last_checked_at": "2026-12-10T02:00:52Z",
   "content_hash": "6cae0f75d6316dec6917be487c89ee2b728a09713de0592e3bf7af3df33a3a45",
   "summary": null,
   "highlights": null,
@@ -128,6 +128,34 @@
     }
   ],
   "changes": [
+    {
+      "id": 1602,
+      "entity_type": "KNOWN_ISSUE",
+      "entity_id": "LIVE-0B0C2C919CBE",
+      "kb_number": "KB5127936",
+      "field_name": "symptoms",
+      "old_value": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen. | OS Build 26300.9818 KB5127936 2026-10-28 | Resolved KB5135566 | 2026-12-08 14:33 PT Windows might not start on devices with old versions of the PxHlpa64.sys driver Status Originating update History Resolved KB5135566 OS Build 26300.9818 KB5127936 2026-10-28 Resolved: 2026-12-08, 10:00 PT Opened: 2026-12-02, 19:09 PT After installing Windows updates released on or after October 28, 2026 ( KB5127936 ) and restarting the device, some Windows devices with Adobe Photoshop Elements 9 or older versions of Roxio or Corel disc-burning software might not start. Affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen. This issue occurs on devices with version 3.1.16 or earlier of the PxHlpa64.sys driver. This driver is installed by Adobe Photoshop Elements 9 and older versions of Roxio, Corel, or Sonic disc-burning software. When virtualization-based security (VBS) is enabled, Windows cannot load the affected driver during startup. Driver version 3.1.17 an",
+      "new_value": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen. | OS Build 26200.9818 KB5127936 2026-10-28 | Resolved KB5135566 | 2026-12-08 14:33 PT Windows might not start on devices with old versions of the PxHlpa64.sys driver Status Originating update History Resolved KB5135566 OS Build 26200.9818 KB5127936 2026-10-28 Resolved: 2026-12-08, 10:00 PT Opened: 2026-12-02, 19:09 PT After installing Windows updates released on or after October 28, 2026 ( KB5127936 ) and restarting the device, some Windows devices with Adobe Photoshop Elements 9 or older versions of Roxio or Corel disc-burning software might not start. Affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen. This issue occurs on devices with version 3.1.16 or earlier of the PxHlpa64.sys driver. This driver is installed by Adobe Photoshop Elements 9 and older versions of Roxio, Corel, or Sonic disc-burning software. When virtualization-based security (VBS) is enabled, Windows cannot load the affected driver during startup. Driver version 3.1.17 an",
+      "change_type": "UPDATED",
+      "content_hash": "be6e4d5df5c68f07d53f82eb893e3e3be683e20f349b5ec2792f2fa9d1224866",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5112msgdesc",
+      "is_demo": false,
+      "detected_at": "2026-12-10T02:00:52Z"
+    },
+    {
+      "id": 1597,
+      "entity_type": "KNOWN_ISSUE",
+      "entity_id": "LIVE-0B0C2C919CBE",
+      "kb_number": "KB5127936",
+      "field_name": "symptoms",
+      "old_value": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen. | OS Build 26200.9818 KB5127936 2026-10-28 | Resolved KB5135566 | 2026-12-08 14:33 PT Windows might not start on devices with old versions of the PxHlpa64.sys driver Status Originating update History Resolved KB5135566 OS Build 26200.9818 KB5127936 2026-10-28 Resolved: 2026-12-08, 10:00 PT Opened: 2026-12-02, 19:09 PT After installing Windows updates released on or after October 28, 2026 ( KB5127936 ) and restarting the device, some Windows devices with Adobe Photoshop Elements 9 or older versions of Roxio or Corel disc-burning software might not start. Affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen. This issue occurs on devices with version 3.1.16 or earlier of the PxHlpa64.sys driver. This driver is installed by Adobe Photoshop Elements 9 and older versions of Roxio, Corel, or Sonic disc-burning software. When virtualization-based security (VBS) is enabled, Windows cannot load the affected driver during startup. Driver version 3.1.17 an",
+      "new_value": "Windows might not start on devices with old versions of the PxHlpa64.sys driver Affected devices might restart repeatedly or open the Windows recovery screen. | OS Build 26300.9818 KB5127936 2026-10-28 | Resolved KB5135566 | 2026-12-08 14:33 PT Windows might not start on devices with old versions of the PxHlpa64.sys driver Status Originating update History Resolved KB5135566 OS Build 26300.9818 KB5127936 2026-10-28 Resolved: 2026-12-08, 10:00 PT Opened: 2026-12-02, 19:09 PT After installing Windows updates released on or after October 28, 2026 ( KB5127936 ) and restarting the device, some Windows devices with Adobe Photoshop Elements 9 or older versions of Roxio or Corel disc-burning software might not start. Affected devices might restart repeatedly, stop responding at the Windows logo, or open Automatic Repair or the Windows recovery screen. This issue occurs on devices with version 3.1.16 or earlier of the PxHlpa64.sys driver. This driver is installed by Adobe Photoshop Elements 9 and older versions of Roxio, Corel, or Sonic disc-burning software. When virtualization-based security (VBS) is enabled, Windows cannot load the affected driver during startup. Driver version 3.1.17 an",
+      "change_type": "UPDATED",
+      "content_hash": "95f5f377518c91acf975569cb7aa2c4c67fd6d11ccdb88f208390a279a128f40",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2#5112msgdesc",
+      "is_demo": false,
+      "detected_at": "2026-12-10T02:00:52Z"
+    },
     {
       "id": 1586,
       "entity_type": "KNOWN_ISSUE",
