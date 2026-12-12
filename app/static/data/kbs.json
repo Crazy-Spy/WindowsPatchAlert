@@ -1,6 +1,36 @@
 {
   "items": [
     {
+      "kb_number": "KB5143899",
+      "title": "Cumulative Security Update KB5143899 for Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2 (OS Build 26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative))",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+      "os_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
+      "release_date": "2026-12-11",
+      "patch_tuesday_cycle": "2026-12",
+      "update_type": "Cumulative",
+      "is_security_update": true,
+      "is_oob": false,
+      "has_kir": false,
+      "health_status": "SAFE",
+      "health_rationale": "SAFE: Official Microsoft Release Health telemetry verified for KB5143899. No active known issues, Known Issue Rollbacks (KIR), or Out-of-Band (OOB) replacements are reported by Microsoft.",
+      "known_issues_count": 0,
+      "active_issues_count": 0,
+      "cve_count": 0,
+      "exploited_cve_count": 0,
+      "supersedes_kbs": [
+        "KB5135566"
+      ],
+      "superseded_by_kbs": [],
+      "oob_replaces_kbs": [],
+      "oob_replaced_by_kbs": [],
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+      "telemetry_verified": true,
+      "data_origin": "Microsoft Release Health (Live Sync)",
+      "is_demo": false,
+      "last_checked_at": "2026-12-12T04:53:27Z",
+      "content_hash": "5e2d3b5c28b16d8750f78bfff2d3dabeaff29137b4140659f85b402246227a5d"
+    },
+    {
       "kb_number": "KB5135566",
       "title": "Cumulative Update KB5135566 for Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2 (OS Build 26300.10248 / 26200.10248 / 26100.10248)",
       "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
@@ -12,9 +42,9 @@
       "is_oob": false,
       "has_kir": false,
       "health_status": "CAUTION",
-      "health_rationale": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"Bluetooth hands-free calling might fail after installing Windows updates Bluetooth pairing succeeds, but hands-free audio endpoints might be missing or unavailable\".",
-      "known_issues_count": 1,
-      "active_issues_count": 1,
+      "health_rationale": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed.\".",
+      "known_issues_count": 3,
+      "active_issues_count": 2,
       "cve_count": 0,
       "exploited_cve_count": 0,
       "supersedes_kbs": [
@@ -22,15 +52,17 @@
         "KB5127936",
         "KB5132061"
       ],
-      "superseded_by_kbs": [],
+      "superseded_by_kbs": [
+        "KB5143899"
+      ],
       "oob_replaces_kbs": [],
       "oob_replaced_by_kbs": [],
       "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-11T09:56:10Z",
-      "content_hash": "3603e65aec52b9995723a941739e66f661cc6860692f500a9843771cd1e8c7d3"
+      "last_checked_at": "2026-12-12T04:53:27Z",
+      "content_hash": "608a6c57f2790209235ded7638e0fe2a613919807e406bee7e2e5f85ba6610ec"
     },
     {
       "kb_number": "KB5134650",
@@ -59,8 +91,36 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-11T09:56:10Z",
+      "last_checked_at": "2026-12-12T04:53:27Z",
       "content_hash": "00bf0ac9e9308853e4f20a5e608b9bd528719b8eb0ad976d7ff8e8c1f388ecf7"
+    },
+    {
+      "kb_number": "KB5132057",
+      "title": "Cumulative Update KB5132057 for Windows 11 26H2 / Windows 11 25H2 (OS Build 26300.10075 / 26200.10075)",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2",
+      "os_build": "26300.10075 / 26200.10075",
+      "release_date": "2026-11-19",
+      "patch_tuesday_cycle": "2026-11",
+      "update_type": "Cumulative",
+      "is_security_update": true,
+      "is_oob": false,
+      "has_kir": false,
+      "health_status": "CAUTION",
+      "health_rationale": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed.\".",
+      "known_issues_count": 1,
+      "active_issues_count": 1,
+      "cve_count": 0,
+      "exploited_cve_count": 0,
+      "supersedes_kbs": [],
+      "superseded_by_kbs": [],
+      "oob_replaces_kbs": [],
+      "oob_replaced_by_kbs": [],
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2",
+      "telemetry_verified": true,
+      "data_origin": "Microsoft Release Health (Live Sync)",
+      "is_demo": false,
+      "last_checked_at": "2026-12-12T04:53:27Z",
+      "content_hash": "7740c739dcc3f13e6ea845344cda1364674e78bc06b045af9de576e3c1d9030c"
     },
     {
       "kb_number": "KB5132061",
@@ -92,7 +152,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-11T09:56:10Z",
+      "last_checked_at": "2026-12-12T04:53:27Z",
       "content_hash": "86f5c84d3dd47dc524ce4923d0dff185f26e5c038966d5cdf3baaf7a3e827d4c"
     },
     {
@@ -122,7 +182,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-11T09:56:10Z",
+      "last_checked_at": "2026-12-12T04:53:27Z",
       "content_hash": "9f6f224e0c25128fc108b18d6239e27b5a57cdf4d598d975fc73b0516b0dfc97"
     },
     {
@@ -152,7 +212,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-11T09:56:10Z",
+      "last_checked_at": "2026-12-12T04:53:27Z",
       "content_hash": "e1ec97c00cc4433fae142d0eb538a400367d2409dcf210486eda0afe257d3a0a"
     },
     {
@@ -184,7 +244,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-11T09:56:10Z",
+      "last_checked_at": "2026-12-12T04:53:27Z",
       "content_hash": "6cae0f75d6316dec6917be487c89ee2b728a09713de0592e3bf7af3df33a3a45"
     },
     {
@@ -278,7 +338,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-11T09:56:10Z",
+      "last_checked_at": "2026-12-12T04:53:27Z",
       "content_hash": "b85b5cda38a98df5866ca2974a5590080113750e964b22fef01c54e892d5e160"
     },
     {
@@ -308,7 +368,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-11T09:56:10Z",
+      "last_checked_at": "2026-12-12T04:53:27Z",
       "content_hash": "a303f6e1b14dafd15562915d921efb94b2a46f4d83955194229917dc44005298"
     },
     {
@@ -492,7 +552,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-11T09:56:10Z",
+      "last_checked_at": "2026-12-12T04:53:27Z",
       "content_hash": "06dc630153026cc9e183ae6a97304ec20dc135b5a193a1004727dcfdfa65598a"
     },
     {
@@ -523,7 +583,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-11T09:56:10Z",
+      "last_checked_at": "2026-12-12T04:53:27Z",
       "content_hash": "e93df655b205a00dbb590c978718bfa7dd60ae56fc20ad8e2ccf85dc624882ee"
     },
     {
@@ -553,7 +613,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-11T09:56:10Z",
+      "last_checked_at": "2026-12-12T04:53:27Z",
       "content_hash": "e0628da88ab8ebaf5b8215995cab59bff3cb1ecbfec34763fbc500ee969d7f2d"
     },
     {
@@ -583,7 +643,7 @@
       "telemetry_verified": true,
       "data_origin": "Microsoft Release Health (Live Sync)",
       "is_demo": false,
-      "last_checked_at": "2026-12-11T09:56:10Z",
+      "last_checked_at": "2026-12-12T04:53:27Z",
       "content_hash": "fa165a536a3b6614fdeda54ca0c379cd480f9fefa4661bb02871cf5ef4310ccb"
     },
     {
@@ -677,7 +737,7 @@
       "content_hash": "edf03361af6dd95a23ffd9a6b7a6173e3cafcd722556ba76c7d5d577136bd8f8"
     }
   ],
-  "total": 22,
+  "total": 24,
   "page": 1,
   "page_size": 200,
   "total_pages": 1,

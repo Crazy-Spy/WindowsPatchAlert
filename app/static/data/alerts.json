@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "id": 14,
+      "kb_number": "KB5135566",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+      "severity": "CAUTION",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5135566 Operational Health Changed: MONITOR -> CAUTION",
+      "summary": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed.\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-12T04:53:27Z"
+    },
+    {
+      "id": 13,
+      "kb_number": "KB5135566",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+      "severity": "MONITOR",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5135566 Operational Health Changed: CAUTION -> MONITOR",
+      "summary": "MONITOR: Safe for phased rings with routine telemetry monitoring. Issue under Microsoft investigation (limited scope): \"December 2026 security update might fail with error 0x800f081f This installation error is observed only on devices that had previously installed the October 2026 preview update.\"; Previously tracked known issue resolved: \"Bluetooth hands-free calling might fail after installing Windows updates Bluetooth pairing succeeds, but hands-free audio endpoints might be missing or unavailable\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-12T04:53:26Z"
+    },
+    {
       "id": 12,
       "kb_number": "KB5135566",
       "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
@@ -169,6 +197,6 @@
       "created_at": "2026-10-13T20:00:00Z"
     }
   ],
-  "total": 12,
-  "unacknowledged_count": 12
+  "total": 14,
+  "unacknowledged_count": 14
 }

@@ -8,28 +8,28 @@
     "2026-08"
   ],
   "status_counts": {
-    "SAFE": 6,
+    "SAFE": 7,
     "MONITOR": 11,
-    "CAUTION": 3,
+    "CAUTION": 4,
     "AFFECTED": 1,
     "UNKNOWN": 1
   },
   "metrics": {
-    "total_kbs": 22,
+    "total_kbs": 24,
     "oob_updates_count": 1,
     "active_kir_count": 3,
-    "active_known_issues_count": 4,
+    "active_known_issues_count": 6,
     "total_cves_count": 5,
     "exploited_cves_count": 2,
-    "unacknowledged_alerts_count": 12,
+    "unacknowledged_alerts_count": 14,
     "sources_total": 8,
     "sources_ok": 8,
     "sources_error": 0,
-    "last_checked_at": "2026-12-11T09:56:11Z",
+    "last_checked_at": "2026-12-12T04:53:27Z",
     "demo_records_count": 8,
-    "live_records_count": 14,
+    "live_records_count": 16,
     "using_demo_seed": false,
-    "last_refresh_at": "2026-12-11T09:56:12Z"
+    "last_refresh_at": "2026-12-12T04:53:28Z"
   },
   "advisory_banner": {
     "level": "AFFECTED",
@@ -72,7 +72,7 @@
         "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
         "os_build": "26300.10248 / 26200.10248 / 26100.10248",
         "health_status": "CAUTION",
-        "rationale": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"Bluetooth hands-free calling might fail after installing Windows updates Bluetooth pairing succeeds, but hands-free audio endpoints might be missing or unavailable\".",
+        "rationale": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed.\".",
         "is_oob": false,
         "oob_replaced_by_kbs": [],
         "oob_replaces_kbs": [],
@@ -81,10 +81,45 @@
         "issues": [
           {
             "title": "Bluetooth hands-free calling might fail after installing Windows updates Bluetooth pairing succeeds, but hands-free audio endpoints might be missing or unavailable",
+            "status": "Resolved",
+            "severity": "Moderate",
+            "oob_fix_kb": null,
+            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#5123msgdesc"
+          },
+          {
+            "title": "December 2026 security update might fail with error 0x800f081f This installation error is observed only on devices that had previously installed the October 2026 preview update.",
+            "status": "Investigating",
+            "severity": "Moderate",
+            "oob_fix_kb": null,
+            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#5127msgdesc"
+          },
+          {
+            "title": "Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed.",
             "status": "Confirmed",
             "severity": "High",
             "oob_fix_kb": null,
-            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#5123msgdesc"
+            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#5105msgdesc"
+          }
+        ]
+      },
+      {
+        "kb_number": "KB5132057",
+        "windows_version": "Windows 11 26H2 / Windows 11 25H2",
+        "os_build": "26300.10075 / 26200.10075",
+        "health_status": "CAUTION",
+        "rationale": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed.\".",
+        "is_oob": false,
+        "oob_replaced_by_kbs": [],
+        "oob_replaces_kbs": [],
+        "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2",
+        "kirs": [],
+        "issues": [
+          {
+            "title": "Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed.",
+            "status": "Confirmed",
+            "severity": "High",
+            "oob_fix_kb": null,
+            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5105msgdesc"
           }
         ]
       },
@@ -136,52 +171,52 @@
   },
   "version_health": [
     {
-      "total_kbs": 7,
-      "safe_count": 0,
+      "total_kbs": 9,
+      "safe_count": 1,
       "monitor_count": 6,
-      "caution_count": 1,
+      "caution_count": 2,
       "affected_count": 0,
       "unknown_count": 0,
       "oob_count": 0,
       "kir_count": 3,
-      "latest_release_date": "2026-12-08",
+      "latest_release_date": "2026-12-11",
       "windows_version": "Windows 11 26H2",
       "overall_status": "CAUTION",
-      "latest_kb": "KB5135566",
-      "latest_build": "26300.10248 / 26200.10248 / 26100.10248",
-      "active_issues": 1
+      "latest_kb": "KB5143899",
+      "latest_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
+      "active_issues": 3
     },
     {
-      "total_kbs": 7,
-      "safe_count": 0,
+      "total_kbs": 9,
+      "safe_count": 1,
       "monitor_count": 6,
-      "caution_count": 1,
+      "caution_count": 2,
       "affected_count": 0,
       "unknown_count": 0,
       "oob_count": 0,
       "kir_count": 3,
-      "latest_release_date": "2026-12-08",
+      "latest_release_date": "2026-12-11",
       "windows_version": "Windows 11 25H2",
       "overall_status": "CAUTION",
-      "latest_kb": "KB5135566",
-      "latest_build": "26300.10248 / 26200.10248 / 26100.10248",
-      "active_issues": 1
+      "latest_kb": "KB5143899",
+      "latest_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
+      "active_issues": 3
     },
     {
-      "total_kbs": 8,
-      "safe_count": 0,
+      "total_kbs": 9,
+      "safe_count": 1,
       "monitor_count": 5,
       "caution_count": 2,
       "affected_count": 1,
       "unknown_count": 0,
       "oob_count": 1,
       "kir_count": 4,
-      "latest_release_date": "2026-12-08",
+      "latest_release_date": "2026-12-11",
       "windows_version": "Windows 11 24H2",
       "overall_status": "AFFECTED",
-      "latest_kb": "KB5135566",
-      "latest_build": "26300.10248 / 26200.10248 / 26100.10248",
-      "active_issues": 2
+      "latest_kb": "KB5143899",
+      "latest_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
+      "active_issues": 3
     },
     {
       "total_kbs": 6,
@@ -233,6 +268,34 @@
     }
   ],
   "latest_alerts": [
+    {
+      "id": 14,
+      "kb_number": "KB5135566",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+      "severity": "CAUTION",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5135566 Operational Health Changed: MONITOR -> CAUTION",
+      "summary": "CAUTION: Requires administrator evaluation before broad deployment. Microsoft confirmed active known issue: \"Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed.\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-12T04:53:27Z"
+    },
+    {
+      "id": 13,
+      "kb_number": "KB5135566",
+      "windows_version": "Windows 11 26H2 / Windows 11 25H2 / Windows 11 24H2",
+      "severity": "MONITOR",
+      "alert_type": "STATUS_CHANGE",
+      "title": "KB5135566 Operational Health Changed: CAUTION -> MONITOR",
+      "summary": "MONITOR: Safe for phased rings with routine telemetry monitoring. Issue under Microsoft investigation (limited scope): \"December 2026 security update might fail with error 0x800f081f This installation error is observed only on devices that had previously installed the October 2026 preview update.\"; Previously tracked known issue resolved: \"Bluetooth hands-free calling might fail after installing Windows updates Bluetooth pairing succeeds, but hands-free audio endpoints might be missing or unavailable\".",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2",
+      "acknowledged": false,
+      "acknowledged_at": null,
+      "is_demo": false,
+      "created_at": "2026-12-12T04:53:26Z"
+    },
     {
       "id": 12,
       "kb_number": "KB5135566",
@@ -344,49 +407,21 @@
       "acknowledged_at": null,
       "is_demo": false,
       "created_at": "2026-11-12T01:45:10Z"
-    },
-    {
-      "id": 2,
-      "kb_number": "KB5045934",
-      "windows_version": "Windows 11 24H2",
-      "severity": "AFFECTED",
-      "alert_type": "OOB_RELEASE",
-      "title": "[Reference Seed] Out-of-Band Update KB5045934 Issued for Windows 11 24H2 (Replaces KB5044284)",
-      "summary": "Microsoft released emergency Out-of-Band update KB5045934 (OS Build 26100.2036) to resolve OpenSSH service startup failure and Kerberos authentication errors in KB5044284.",
-      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
-      "acknowledged": false,
-      "acknowledged_at": null,
-      "is_demo": true,
-      "created_at": "2026-10-16T15:00:00Z"
-    },
-    {
-      "id": 1,
-      "kb_number": "KB5044284",
-      "windows_version": "Windows 11 24H2",
-      "severity": "AFFECTED",
-      "alert_type": "STATUS_CHANGE",
-      "title": "KB5044284 Operational Health Changed: SAFE -> AFFECTED",
-      "summary": "AFFECTED: Do not deploy KB5044284 without remediation. Microsoft issued Out-of-Band (OOB) emergency replacement update(s) KB5045934 to resolve critical regressions in KB5044284; Confirmed critical component failure: \"OpenSSH (sshd) service fails to start and Kerberos authentication failure after installing KB5044284\" (Confirmed).",
-      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
-      "acknowledged": false,
-      "acknowledged_at": null,
-      "is_demo": true,
-      "created_at": "2026-10-16T14:30:00Z"
     }
   ],
   "collector": {
     "is_running": false,
     "current_source": null,
-    "started_at": "2026-12-11T09:56:10Z",
-    "finished_at": "2026-12-11T09:56:12Z",
+    "started_at": "2026-12-12T04:53:26Z",
+    "finished_at": "2026-12-12T04:53:28Z",
     "last_trigger": "scheduled_action",
     "last_status": "COMPLETED",
     "sources_total": 8,
     "sources_completed": 8,
     "sources_succeeded": 8,
     "sources_failed": 0,
-    "changes_detected": 16,
-    "last_summary": "Checked 8/8 Microsoft sources: 8 succeeded, 0 failed, 16 field-level change(s) recorded.",
+    "changes_detected": 51,
+    "last_summary": "Checked 8/8 Microsoft sources: 8 succeeded, 0 failed, 51 field-level change(s) recorded.",
     "errors": [],
     "schedule_interval_minutes": 240
   }
