@@ -25,11 +25,11 @@
     "sources_total": 8,
     "sources_ok": 8,
     "sources_error": 0,
-    "last_checked_at": "2026-12-14T02:59:48Z",
+    "last_checked_at": "2026-12-14T20:16:07Z",
     "demo_records_count": 8,
     "live_records_count": 16,
     "using_demo_seed": false,
-    "last_refresh_at": "2026-12-14T02:59:49Z"
+    "last_refresh_at": "2026-12-14T20:16:08Z"
   },
   "advisory_banner": {
     "level": "AFFECTED",
@@ -412,16 +412,16 @@
   "collector": {
     "is_running": false,
     "current_source": null,
-    "started_at": "2026-12-14T02:59:47Z",
-    "finished_at": "2026-12-14T02:59:49Z",
+    "started_at": "2026-12-14T20:16:05Z",
+    "finished_at": "2026-12-14T20:16:08Z",
     "last_trigger": "scheduled_action",
     "last_status": "COMPLETED",
     "sources_total": 8,
     "sources_completed": 8,
     "sources_succeeded": 8,
     "sources_failed": 0,
-    "changes_detected": 21,
-    "last_summary": "Checked 8/8 Microsoft sources: 8 succeeded, 0 failed, 21 field-level change(s) recorded.",
+    "changes_detected": 15,
+    "last_summary": "Checked 8/8 Microsoft sources: 8 succeeded, 0 failed, 15 field-level change(s) recorded.",
     "errors": [],
     "schedule_interval_minutes": 240
   }

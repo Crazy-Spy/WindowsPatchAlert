@@ -23,7 +23,7 @@
   "telemetry_verified": true,
   "data_origin": "Microsoft Release Health (Live Sync)",
   "is_demo": false,
-  "last_checked_at": "2026-12-14T02:59:47Z",
+  "last_checked_at": "2026-12-14T20:16:06Z",
   "content_hash": "7740c739dcc3f13e6ea845344cda1364674e78bc06b045af9de576e3c1d9030c",
   "summary": null,
   "highlights": null,
@@ -35,7 +35,7 @@
       "windows_version": "Windows 11 26H2 / Windows 11 25H2",
       "os_build": "26300.10075 / 26200.10075",
       "title": "Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed.",
-      "symptoms": "Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed. | OS Build 26200.10075 KB5132057 2026-11-19 | Confirmed | 2026-12-11 17:53 PT Task Manager might display incorrect CPU speed after Windows updates Status Originating update History Confirmed OS Build 26200.10075 KB5132057 2026-11-19 Last updated: 2026-12-11, 17:53 PT Opened: 2026-12-11, 17:53 PT After installing the November 2026 non-security preview update ( KB5132057 ) and later updates, some Windows devices might display an incorrect CPU speed in Task Manager. Affected devices might show the CPU speed remaining at its base frequency or displaying a fixed low value instead of reflecting normal changes in processor frequency. Other system monitoring tools might continue to report CPU frequency changes correctly. Please note this issue is strictly with the Task Manager reading and reporting of processor speed. It does not affect actual device or CPU performance. Next steps : Microsoft is working on a resolution for this issue, which is planned for a future Windows update. Additional information ",
+      "symptoms": "Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed. | OS Build 26200.10075 KB5132057 2026-11-19 | Confirmed | 2026-12-11 18:10 PT Task Manager might display incorrect CPU speed after Windows updates Status Originating update History Confirmed OS Build 26200.10075 KB5132057 2026-11-19 Last updated: 2026-12-11, 18:10 PT Opened: 2026-12-11, 17:53 PT After installing the November 2026 non-security preview update ( KB5132057 ) and later updates, some Windows devices might display an incorrect CPU speed in Task Manager. Affected devices might show the CPU speed remaining at its base frequency or displaying a fixed low value instead of reflecting normal changes in processor frequency. Other system monitoring tools might continue to report CPU frequency changes correctly. Please note this issue is strictly with the Task Manager reading and reporting of processor speed. It does not affect actual device or CPU performance. Next steps : Microsoft is working on a resolution for this issue, which is planned for a future Windows update. Additional information ",
       "status": "Confirmed",
       "severity": "High",
       "is_severe_failure": false,
@@ -52,7 +52,7 @@
       "resolved_date": null,
       "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5105msgdesc",
       "is_demo": 0,
-      "content_hash": "d879b17fe443d6ce34546f293fbfd4fd28a851d51a39bc868cc606cd22940c9f"
+      "content_hash": "ff19245919050d85724acaca15daf093838c7ab89fb9cfc21de2a3db5a699647"
     }
   ],
   "cves": [],
@@ -87,6 +87,34 @@
     }
   ],
   "changes": [
+    {
+      "id": 1797,
+      "entity_type": "KNOWN_ISSUE",
+      "entity_id": "LIVE-EB49F6A45732",
+      "kb_number": "KB5132057",
+      "field_name": "symptoms",
+      "old_value": "Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed. | OS Build 26300.10075 KB5132057 2026-11-19 | Confirmed | 2026-12-11 18:10 PT Task Manager might display incorrect CPU speed after Windows updates Status Originating update History Confirmed OS Build 26300.10075 KB5132057 2026-11-19 Last updated: 2026-12-11, 18:10 PT Opened: 2026-12-11, 17:53 PT After installing the November 2026 non-security preview update ( KB5132057 ) and later updates, some Windows devices might display an incorrect CPU speed in Task Manager. Affected devices might show the CPU speed remaining at its base frequency or displaying a fixed low value instead of reflecting normal changes in processor frequency. Other system monitoring tools might continue to report CPU frequency changes correctly. Please note this issue is strictly with the Task Manager reading and reporting of processor speed. It does not affect actual device or CPU performance. Next steps : Microsoft is working on a resolution for this issue, which is planned for a future Windows update. Additional information",
+      "new_value": "Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed. | OS Build 26200.10075 KB5132057 2026-11-19 | Confirmed | 2026-12-11 18:10 PT Task Manager might display incorrect CPU speed after Windows updates Status Originating update History Confirmed OS Build 26200.10075 KB5132057 2026-11-19 Last updated: 2026-12-11, 18:10 PT Opened: 2026-12-11, 17:53 PT After installing the November 2026 non-security preview update ( KB5132057 ) and later updates, some Windows devices might display an incorrect CPU speed in Task Manager. Affected devices might show the CPU speed remaining at its base frequency or displaying a fixed low value instead of reflecting normal changes in processor frequency. Other system monitoring tools might continue to report CPU frequency changes correctly. Please note this issue is strictly with the Task Manager reading and reporting of processor speed. It does not affect actual device or CPU performance. Next steps : Microsoft is working on a resolution for this issue, which is planned for a future Windows update. Additional information",
+      "change_type": "UPDATED",
+      "content_hash": "ff19245919050d85724acaca15daf093838c7ab89fb9cfc21de2a3db5a699647",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-25h2#5105msgdesc",
+      "is_demo": false,
+      "detected_at": "2026-12-14T20:16:06Z"
+    },
+    {
+      "id": 1792,
+      "entity_type": "KNOWN_ISSUE",
+      "entity_id": "LIVE-EB49F6A45732",
+      "kb_number": "KB5132057",
+      "field_name": "symptoms",
+      "old_value": "Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed. | OS Build 26200.10075 KB5132057 2026-11-19 | Confirmed | 2026-12-11 17:53 PT Task Manager might display incorrect CPU speed after Windows updates Status Originating update History Confirmed OS Build 26200.10075 KB5132057 2026-11-19 Last updated: 2026-12-11, 17:53 PT Opened: 2026-12-11, 17:53 PT After installing the November 2026 non-security preview update ( KB5132057 ) and later updates, some Windows devices might display an incorrect CPU speed in Task Manager. Affected devices might show the CPU speed remaining at its base frequency or displaying a fixed low value instead of reflecting normal changes in processor frequency. Other system monitoring tools might continue to report CPU frequency changes correctly. Please note this issue is strictly with the Task Manager reading and reporting of processor speed. It does not affect actual device or CPU performance. Next steps : Microsoft is working on a resolution for this issue, which is planned for a future Windows update. Additional information",
+      "new_value": "Task Manager might display incorrect CPU speed after Windows updates The displayed CPU speed might remain at the processor's base frequency instead of reflecting its actual operating speed. | OS Build 26300.10075 KB5132057 2026-11-19 | Confirmed | 2026-12-11 18:10 PT Task Manager might display incorrect CPU speed after Windows updates Status Originating update History Confirmed OS Build 26300.10075 KB5132057 2026-11-19 Last updated: 2026-12-11, 18:10 PT Opened: 2026-12-11, 17:53 PT After installing the November 2026 non-security preview update ( KB5132057 ) and later updates, some Windows devices might display an incorrect CPU speed in Task Manager. Affected devices might show the CPU speed remaining at its base frequency or displaying a fixed low value instead of reflecting normal changes in processor frequency. Other system monitoring tools might continue to report CPU frequency changes correctly. Please note this issue is strictly with the Task Manager reading and reporting of processor speed. It does not affect actual device or CPU performance. Next steps : Microsoft is working on a resolution for this issue, which is planned for a future Windows update. Additional information",
+      "change_type": "UPDATED",
+      "content_hash": "d34fbf258de2bfbabfc6364895e06dd84e0369d68e598e97fdf6018b259cbc5c",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-26h2#5105msgdesc",
+      "is_demo": false,
+      "detected_at": "2026-12-14T20:16:05Z"
+    },
     {
       "id": 1778,
       "entity_type": "KNOWN_ISSUE",
