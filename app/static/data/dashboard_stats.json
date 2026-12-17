@@ -18,18 +18,18 @@
     "total_kbs": 24,
     "oob_updates_count": 1,
     "active_kir_count": 3,
-    "active_known_issues_count": 6,
+    "active_known_issues_count": 7,
     "total_cves_count": 5,
     "exploited_cves_count": 2,
     "unacknowledged_alerts_count": 14,
     "sources_total": 8,
     "sources_ok": 8,
     "sources_error": 0,
-    "last_checked_at": "2026-12-17T04:03:08Z",
+    "last_checked_at": "2026-12-17T14:46:41Z",
     "demo_records_count": 8,
     "live_records_count": 16,
     "using_demo_seed": false,
-    "last_refresh_at": "2026-12-17T04:03:09Z"
+    "last_refresh_at": "2026-12-17T14:46:42Z"
   },
   "advisory_banner": {
     "level": "AFFECTED",
@@ -99,6 +99,13 @@
             "severity": "High",
             "oob_fix_kb": null,
             "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#5105msgdesc"
+          },
+          {
+            "title": "December 2026 security update might fail with error 0x800f081f Devices encountering this error will initiate an automatic repair, allowing updates to install successfully.",
+            "status": "Mitigated",
+            "severity": "Moderate",
+            "oob_fix_kb": null,
+            "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2#5127msgdesc"
           }
         ]
       },
@@ -184,7 +191,7 @@
       "overall_status": "CAUTION",
       "latest_kb": "KB5143899",
       "latest_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
-      "active_issues": 3
+      "active_issues": 4
     },
     {
       "total_kbs": 9,
@@ -200,7 +207,7 @@
       "overall_status": "CAUTION",
       "latest_kb": "KB5143899",
       "latest_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
-      "active_issues": 3
+      "active_issues": 4
     },
     {
       "total_kbs": 9,
@@ -216,7 +223,7 @@
       "overall_status": "AFFECTED",
       "latest_kb": "KB5143899",
       "latest_build": "26300 (Cumulative) / 26200 (Cumulative) / 26100 (Cumulative)",
-      "active_issues": 3
+      "active_issues": 4
     },
     {
       "total_kbs": 6,
@@ -412,16 +419,16 @@
   "collector": {
     "is_running": false,
     "current_source": null,
-    "started_at": "2026-12-17T04:03:07Z",
-    "finished_at": "2026-12-17T04:03:09Z",
+    "started_at": "2026-12-17T14:46:40Z",
+    "finished_at": "2026-12-17T14:46:42Z",
     "last_trigger": "scheduled_action",
     "last_status": "COMPLETED",
     "sources_total": 8,
     "sources_completed": 8,
     "sources_succeeded": 8,
     "sources_failed": 0,
-    "changes_detected": 14,
-    "last_summary": "Checked 8/8 Microsoft sources: 8 succeeded, 0 failed, 14 field-level change(s) recorded.",
+    "changes_detected": 17,
+    "last_summary": "Checked 8/8 Microsoft sources: 8 succeeded, 0 failed, 17 field-level change(s) recorded.",
     "errors": [],
     "schedule_interval_minutes": 240
   }
