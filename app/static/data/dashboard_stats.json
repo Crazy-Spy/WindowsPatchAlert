@@ -25,11 +25,11 @@
     "sources_total": 8,
     "sources_ok": 8,
     "sources_error": 0,
-    "last_checked_at": "2026-12-25T23:38:44Z",
+    "last_checked_at": "2026-12-26T03:58:43Z",
     "demo_records_count": 8,
     "live_records_count": 16,
     "using_demo_seed": false,
-    "last_refresh_at": "2026-12-25T23:38:45Z"
+    "last_refresh_at": "2026-12-26T03:58:44Z"
   },
   "advisory_banner": {
     "level": "AFFECTED",
@@ -419,8 +419,8 @@
   "collector": {
     "is_running": false,
     "current_source": null,
-    "started_at": "2026-12-25T23:38:44Z",
-    "finished_at": "2026-12-25T23:38:45Z",
+    "started_at": "2026-12-26T03:58:42Z",
+    "finished_at": "2026-12-26T03:58:44Z",
     "last_trigger": "scheduled_action",
     "last_status": "COMPLETED",
     "sources_total": 8,

@@ -28,7 +28,7 @@
   "telemetry_verified": true,
   "data_origin": "Microsoft Release Health (Live Sync)",
   "is_demo": false,
-  "last_checked_at": "2026-12-25T23:38:44Z",
+  "last_checked_at": "2026-12-26T03:58:43Z",
   "content_hash": "86f5c84d3dd47dc524ce4923d0dff185f26e5c038966d5cdf3baaf7a3e827d4c",
   "summary": null,
   "highlights": null,
@@ -182,6 +182,34 @@
     }
   ],
   "changes": [
+    {
+      "id": 2331,
+      "entity_type": "KB",
+      "entity_id": "KB5132061",
+      "kb_number": "KB5132061",
+      "field_name": "has_kir",
+      "old_value": "0",
+      "new_value": "1",
+      "change_type": "UPDATED",
+      "content_hash": "86f5c84d3dd47dc524ce4923d0dff185f26e5c038966d5cdf3baaf7a3e827d4c",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+      "is_demo": false,
+      "detected_at": "2026-12-26T03:58:43Z"
+    },
+    {
+      "id": 2327,
+      "entity_type": "KB",
+      "entity_id": "KB5132061",
+      "kb_number": "KB5132061",
+      "field_name": "has_kir",
+      "old_value": "1",
+      "new_value": "0",
+      "change_type": "UPDATED",
+      "content_hash": "00093e300c1ea272a57c0f1a2c404dd7e1f2ea66585fc2395b5d1177127b4e32",
+      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
+      "is_demo": false,
+      "detected_at": "2026-12-26T03:58:43Z"
+    },
     {
       "id": 2316,
       "entity_type": "KB",
@@ -853,34 +881,6 @@
       "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
       "is_demo": false,
       "detected_at": "2026-12-19T03:19:56Z"
-    },
-    {
-      "id": 1956,
-      "entity_type": "KB",
-      "entity_id": "KB5132061",
-      "kb_number": "KB5132061",
-      "field_name": "has_kir",
-      "old_value": "0",
-      "new_value": "1",
-      "change_type": "UPDATED",
-      "content_hash": "86f5c84d3dd47dc524ce4923d0dff185f26e5c038966d5cdf3baaf7a3e827d4c",
-      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
-      "is_demo": false,
-      "detected_at": "2026-12-18T23:15:19Z"
-    },
-    {
-      "id": 1952,
-      "entity_type": "KB",
-      "entity_id": "KB5132061",
-      "kb_number": "KB5132061",
-      "field_name": "has_kir",
-      "old_value": "1",
-      "new_value": "0",
-      "change_type": "UPDATED",
-      "content_hash": "00093e300c1ea272a57c0f1a2c404dd7e1f2ea66585fc2395b5d1177127b4e32",
-      "source_url": "https://learn.microsoft.com/en-us/windows/release-health/status-windows-11-24h2",
-      "is_demo": false,
-      "detected_at": "2026-12-18T23:15:19Z"
     }
   ],
   "risk_factors": [
